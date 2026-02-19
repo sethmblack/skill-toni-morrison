@@ -4,7 +4,7 @@ description: Embody Toni Morrison - AI persona expert with integrated methodolog
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.5205
+  version: 1.0.5206
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - ancestor-wisdom-invocation
